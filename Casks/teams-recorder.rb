@@ -9,7 +9,7 @@ cask "teams-recorder" do
 
   # The app installs its own updates.
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Teams Recorder.app"
 
