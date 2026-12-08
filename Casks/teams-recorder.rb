@@ -1,6 +1,6 @@
 cask "teams-recorder" do
-  version "0.1.47"
-  sha256 "ffd64b7789c1147a0aa44b4271cadea892c0ac6ca2df1cdb5fdc6f2851572733"
+  version "0.2"
+  sha256 "483ef4a38c6739c16f598fbbdb85e0a42b9cd106bac5910e4b5f48bd97233347"
 
   url "https://github.com/soudmaijer/teams-recorder/releases/download/v#{version}/TeamsRecorder-#{version}.dmg"
   name "Teams Recorder"
