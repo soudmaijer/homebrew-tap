@@ -1,6 +1,6 @@
 cask "karaoke" do
-  version "0.1.24"
-  sha256 "b9e027b69d1c1984cca3505882bc570708869df17b29ab621ee6017aec6039dd"
+  version "0.1.25"
+  sha256 "362a6c007f75552c52d4ee630be7852aab2698664e8201c2340a0d841d8b224b"
 
   url "https://github.com/soudmaijer/karaoke/releases/download/v#{version}/Karaoke-#{version}.dmg"
   name "Karaoke"
